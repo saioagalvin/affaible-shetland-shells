@@ -1,6 +1,6 @@
 # Affaible: Shetland Shells Case Study
 
-This repository contains my code towards Affaible's proof-of-concept "Shetland Shells Project", which used the Vectographer tool to classify the species of shells from images.
+This repository contains my code towards Affaible's proof-of-concept "Shetland Shells Project" (<https://www.affaible.com/>), which used the Vectographer tool to classify the species of shells from images.
 The code measures the performance of the classifier using the metrics described in Mohammed et. al.'s 2025 paper, found here: <https://arxiv.org/pdf/2207.14529>.
 
 ## License
